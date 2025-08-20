@@ -1,0 +1,7 @@
+package com.controller;
+
+public class One2Mcontrol {
+   public static void main(String[] args) {
+	One2Mservice o = new One2Mservice();
+}
+}

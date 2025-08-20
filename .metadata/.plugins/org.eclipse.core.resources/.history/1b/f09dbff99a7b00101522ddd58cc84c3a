@@ -1,0 +1,6 @@
+package com.entity;
+
+public class girls {
+   private int g_id;
+   private String 
+}

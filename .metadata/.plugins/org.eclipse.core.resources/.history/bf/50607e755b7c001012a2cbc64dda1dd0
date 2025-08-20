@@ -1,0 +1,7 @@
+package com.dao;
+
+public class InsertDao {
+    public void Insertdt() {
+    	Configuration cfg = new Configuration();
+    }
+}

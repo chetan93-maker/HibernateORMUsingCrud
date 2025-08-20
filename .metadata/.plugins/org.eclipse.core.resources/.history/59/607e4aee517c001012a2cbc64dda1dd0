@@ -1,0 +1,9 @@
+package com.controller;
+
+import com.service.InsertService;
+
+public class insertControl {
+ public static void main(String[] args) {
+	InsertService is = new InsertService();
+}
+}

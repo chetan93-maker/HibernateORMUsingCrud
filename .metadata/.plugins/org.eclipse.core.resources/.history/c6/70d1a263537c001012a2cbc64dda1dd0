@@ -1,0 +1,19 @@
+package com.dao;
+
+import org.hibernate.Session;
+import org.hibernate.SessionFactory;
+import org.hibernate.cfg.Configuration;
+
+import com.entity.YogaTeacher;
+
+public class UpdateDao {
+   public void upddt() {
+	   Configuration cfg = new Configuration();
+	   cfg.configure();
+	   cfg.addAnnotatedClass(YogaTeacher.class);
+	   
+	   SessionFactory sf = cfg.buildSessionFactory();
+	   Session ss = sf.openSession();
+	   ss.beginTransaction();
+   }
+}

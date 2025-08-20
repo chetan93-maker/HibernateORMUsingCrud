@@ -1,0 +1,17 @@
+package com.dao;
+
+import org.hibernate.SessionFactory;
+import org.hibernate.cfg.Configuration;
+
+import com.entity.Employee;
+
+public class deletedao {
+  public void deldt() {
+	  Configuration cfg = new Configuration();
+	  cfg.configure();
+	  cfg.addAnnotatedClass(Employee.class);
+	  
+	  SessionFactory sf = cfg.buildSessionFactory();
+      sf.openSession();  
+  }
+}

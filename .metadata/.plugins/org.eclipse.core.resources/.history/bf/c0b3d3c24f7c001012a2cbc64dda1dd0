@@ -1,0 +1,9 @@
+package com.entity;
+
+public class YogaTeacher {
+     
+	private int y_id;
+	String y_name;
+	String y_experiance;
+	
+}

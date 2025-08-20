@@ -1,0 +1,11 @@
+package com.entity;
+
+import jakarta.persistence.Entity;
+
+@Entity
+public class Department {
+     
+	
+	private int Dept_id;
+	private String Dept_name;
+}

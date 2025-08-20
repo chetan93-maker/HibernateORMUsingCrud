@@ -1,0 +1,7 @@
+package com.controller;
+
+public class deletecontroller {
+  public static void main(String[] args) {
+	
+}
+}

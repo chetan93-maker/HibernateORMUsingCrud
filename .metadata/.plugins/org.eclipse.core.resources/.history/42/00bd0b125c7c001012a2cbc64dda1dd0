@@ -1,0 +1,22 @@
+package com.dao;
+
+import org.hibernate.Session;
+import org.hibernate.SessionFactory;
+import org.hibernate.Transaction;
+import org.hibernate.cfg.Configuration;
+
+import com.entity.Employee;
+
+public class InsertDao {
+    public void Insertdt() {
+    	Configuration cfg = new Configuration();
+        cfg.configure();
+        cfg.addAnnotatedClass(Employee.class);
+        
+        SessionFactory sf = cfg.buildSessionFactory();
+        Session ss = sf.openSession();
+        Transaction tr = ss.beginTransaction();
+        
+        String hql = "Insert into Employee(name,age)"
+    }
+}

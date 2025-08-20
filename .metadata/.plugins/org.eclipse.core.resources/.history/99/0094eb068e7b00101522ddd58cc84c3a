@@ -1,0 +1,14 @@
+package com.entity;
+
+import jakarta.persistence.Entity;
+import jakarta.persistence.Id;
+
+@Entity
+public class Department {
+     
+    @Id
+	private int Dept_id;
+	private String Dept_name;
+    
+	private list<
+}

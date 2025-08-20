@@ -1,0 +1,8 @@
+package com.dao;
+
+public class DeleteDao {
+     public void Deldt() {
+    	 configuration cfg = new CAonfiguration();
+    	 
+     }
+}

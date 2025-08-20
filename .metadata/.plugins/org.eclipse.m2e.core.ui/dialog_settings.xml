@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<section name="Workbench">
+	<section name="MavenProjectWizardLocationPage">
+		<list key="location">
+			<item value="D:\java\java\fullstackjbkworkspaces\advancejavajbk\Hibernate ORM\CRUD_Using-hql\src\main\java\com\dao\updatedao.java"/>
+			<item value="D:\java\java\fullstackjbkworkspaces\advancejavajbk\Hibernate ORM\CRUD_UsingOneToMany\src\main\java\com\controller\One2Mcontrol.java"/>
+			<item value="D:\java\java\fullstackjbkworkspaces\advancejavajbk\Hibernate ORM\CRUD_UsingMapping2\src\main\java\com\entity\Owner.java"/>
+			<item value="D:\java\java\fullstackjbkworkspaces\advancejavajbk\Hibernate ORM\EmployeeManagementSystem\src\main\java\com\jsl\Employee.java"/>
+		</list>
+		<list key="projectNameTemplate">
+			<item value="[artifactId]"/>
+			<item value="[artifactId]-TRUNK"/>
+			<item value="[artifactId]-[version]"/>
+			<item value="[groupId].[artifactId]"/>
+			<item value="[groupId].[artifactId]-[version]"/>
+			<item value="[name]"/>
+		</list>
+	</section>
+	<section name="MavenProjectWizardArchetypePage">
+		<list key="projectNameTemplate">
+			<item value="[artifactId]"/>
+			<item value="[artifactId]-TRUNK"/>
+			<item value="[artifactId]-[version]"/>
+			<item value="[groupId].[artifactId]"/>
+			<item value="[groupId].[artifactId]-[version]"/>
+			<item value="[name]"/>
+		</list>
+	</section>
+	<section name="Maven2ProjectWizardArchifactPage">
+		<list key="package">
+		</list>
+		<list key="groupId">
+		</list>
+		<list key="artifactId">
+		</list>
+		<list key="projectNameTemplate">
+			<item value="[artifactId]"/>
+			<item value="[artifactId]-TRUNK"/>
+			<item value="[artifactId]-[version]"/>
+			<item value="[groupId].[artifactId]"/>
+			<item value="[groupId].[artifactId]-[version]"/>
+			<item value="[name]"/>
+		</list>
+		<list key="version">
+			<item value="0.0.1-SNAPSHOT"/>
+		</list>
+	</section>
+	<section name="MavenProjectWizardArtifactPage">
+		<list key="groupId">
+			<item value="com.di"/>
+			<item value="com.hql"/>
+			<item value="com.crud"/>
+			<item value="com.m2m"/>
+			<item value="com.12M"/>
+			<item value="com.map"/>
+			<item value="com.map2"/>
+			<item value="com.mvn"/>
+			<item value="com.entertainment"/>
+			<item value="com.jsl"/>
+			<item value="com.justchill"/>
+			<item value="DemoMaven"/>
+		</list>
+		<list key="name">
+		</list>
+		<list key="artifactId">
+			<item value="CRUD_Using-hql"/>
+			<item value="CRUD_Using-Method"/>
+			<item value="CRUD_UsingM2M"/>
+			<item value="CRUD_UsingOneToMany"/>
+			<item value="CRUD_UsingMappingManytoOne"/>
+			<item value="CRUD_UsingMapping2"/>
+			<item value="CRUD_Using-Mapping"/>
+			<item value="crudwithHQL"/>
+			<item value="EventManagementSystem"/>
+			<item value="EmployeeManagementSystem"/>
+			<item value="MavenDemo"/>
+			<item value="com.jsc"/>
+		</list>
+		<list key="projectNameTemplate">
+			<item value="[artifactId]"/>
+			<item value="[artifactId]-TRUNK"/>
+			<item value="[artifactId]-[version]"/>
+			<item value="[groupId].[artifactId]"/>
+			<item value="[groupId].[artifactId]-[version]"/>
+			<item value="[name]"/>
+		</list>
+		<list key="version">
+			<item value="0.0.1-SNAPSHOT"/>
+		</list>
+	</section>
+	<section name="org.eclipse.m2e.core.pom.overview">
+	</section>
+	<section name="org.eclipse.m2e.core.pom.dependencies">
+	</section>
+</section>

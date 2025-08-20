@@ -1,0 +1,10 @@
+package com.dao;
+
+import org.hibernate.cfg.Configuration;
+
+public class InsertData {
+
+	public void insertd() {
+		Configuration cfg = new Configuration();
+	}
+}

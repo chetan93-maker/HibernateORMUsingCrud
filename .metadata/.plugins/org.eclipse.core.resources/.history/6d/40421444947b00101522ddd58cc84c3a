@@ -1,0 +1,9 @@
+package com.entity;
+
+import jakarta.persistence.Entity;
+
+@Entity
+public class CarCompany {
+   
+	private 
+}

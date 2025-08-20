@@ -1,0 +1,23 @@
+package com.entity;
+
+import java.util.List;
+
+import jakarta.persistence.Entity;
+import jakarta.persistence.Id;
+
+@Entity
+public class Department {
+     
+    @Id
+	private int Dept_id;
+	private String Dept_name;
+    
+	private List<Employee> emp;
+
+	public Department() {
+		super();
+		// TODO Auto-generated constructor stub
+	}
+	
+	
+}

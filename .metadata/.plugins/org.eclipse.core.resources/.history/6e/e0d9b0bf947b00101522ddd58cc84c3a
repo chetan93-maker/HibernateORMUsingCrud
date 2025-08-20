@@ -1,0 +1,13 @@
+package com.entity;
+
+import jakarta.persistence.Entity;
+
+@Entity
+public class CarCompany {
+   
+	private int CC_id;
+	private String CC_name;
+	
+	@OneToMany
+	private Cars car;
+}

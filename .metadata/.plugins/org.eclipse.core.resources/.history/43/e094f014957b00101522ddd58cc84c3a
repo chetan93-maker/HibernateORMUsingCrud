@@ -1,0 +1,12 @@
+package com.entity;
+
+import jakarta.persistence.ManyToOne;
+
+public class Cars {
+  private int car_id;
+  private String car_name;
+  private String car_model;
+  
+  @ManyToOne
+  
+}

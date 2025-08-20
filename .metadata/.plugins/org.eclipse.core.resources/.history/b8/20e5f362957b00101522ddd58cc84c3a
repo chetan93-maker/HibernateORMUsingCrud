@@ -1,0 +1,26 @@
+package com.entity;
+
+import jakarta.persistence.Entity;
+import jakarta.persistence.OneToMany;
+
+@Entity
+public class CarCompany {
+   
+	private int CC_id;
+	private String CC_name;
+	
+	@OneToMany(mappedBy = "cc")
+	private Cars car;
+
+	public CarCompany() {
+		
+	}
+
+	public CarCompany(int cC_id, String cC_name, Cars car) {
+		super();
+		CC_id = cC_id;
+		CC_name = cC_name;
+		this.car = car;
+	}
+	
+}

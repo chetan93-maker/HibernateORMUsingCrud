@@ -1,0 +1,7 @@
+package com.entity;
+
+public class Department {
+     
+	private int Dept_id;
+	private String Dept_name;
+}

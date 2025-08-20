@@ -1,0 +1,39 @@
+package com.entity;
+
+import java.util.List;
+
+import jakarta.persistence.Entity;
+import jakarta.persistence.Id;
+import jakarta.persistence.OneToMany;
+
+@Entity
+public class CarCompany {
+   
+	@Id
+	private int CC_id;
+	private String CC_name;
+	
+	@OneToMany(mappedBy = "cc")
+	private List<Cars> car;
+
+	public CarCompany() {
+		
+	}
+
+	
+
+	public CarCompany(int cC_id, String cC_name, List<Cars> car) {
+		super();
+		CC_id = cC_id;
+		CC_name = cC_name;
+		this.car = car;
+	}
+
+
+
+	@Override
+	public String toString() {
+		return "CarCompany [CC_id=" + CC_id + ", CC_name=" + CC_name + ", car=" + car + "]";
+	}
+	
+}

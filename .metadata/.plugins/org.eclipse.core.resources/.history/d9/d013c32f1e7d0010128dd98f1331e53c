@@ -1,0 +1,7 @@
+package com.controller;
+
+public class getsingcontrol {
+public static void main(String[] args) {
+	
+}
+}

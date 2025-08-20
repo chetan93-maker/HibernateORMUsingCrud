@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">
+<refactoring comment="Rename resource &apos;MavenDemo&apos; to &apos;CrudOperationUsing_Method&apos;" description="Rename resource &apos;MavenDemo&apos;" flags="7" id="org.eclipse.ltk.core.refactoring.rename.resource" input="/MavenDemo" name="CrudOperationUsing_Method" stamp="1753724645559" updateReferences="true"/>
+</session>

@@ -1,0 +1,6 @@
+package com.entity;
+
+public class Cars {
+  private int car_id;
+  private String car_
+}

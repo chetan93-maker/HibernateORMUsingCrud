@@ -1,0 +1,15 @@
+package com.entity;
+
+import jakarta.persistence.Entity;
+import jakarta.persistence.Id;
+
+@Entity
+public class boys {
+
+	@Id
+	private int b_id;
+	private String b_name;
+	private String b_std;
+	
+	
+}

@@ -1,0 +1,26 @@
+package com.entity;
+
+import java.util.Set;
+
+import jakarta.persistence.Entity;
+import jakarta.persistence.Id;
+import jakarta.persistence.ManyToMany;
+
+@Entity
+public class boys {
+
+	@Id
+	private int b_id;
+	private String b_name;
+	private int b_age;
+	private String b_std;
+	
+	@ManyToMany
+	private Set<girls> gr;
+
+	public boys() {
+		super();
+		// TODO Auto-generated constructor stub
+	}
+	
+}

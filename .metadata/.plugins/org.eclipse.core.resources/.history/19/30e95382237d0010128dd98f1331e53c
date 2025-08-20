@@ -1,0 +1,8 @@
+package com.service;
+
+public class updateservice {
+   public void updatedt() {
+	   updatedao us = new updateservice();
+	   us.updatedt();
+   }
+}

@@ -1,0 +1,11 @@
+package com.dao;
+
+import org.hibernate.cfg.Configuration;
+
+public class M21Dao {
+ 
+	public void M21() {
+		Configuration cfg = new configuration();
+		cfg
+	}
+}

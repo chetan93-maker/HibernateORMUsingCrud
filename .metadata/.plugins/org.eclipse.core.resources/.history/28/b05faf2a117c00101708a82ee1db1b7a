@@ -1,0 +1,21 @@
+package com.entity;
+
+import java.util.Set;
+
+import jakarta.persistence.Entity;
+import jakarta.persistence.Id;
+import jakarta.persistence.ManyToMany;
+
+@Entity
+public class girls {
+	
+   @Id	
+   private int g_id;
+   private String g_name;
+   private int g_age;
+   private int g_std;
+   
+   @ManyToMany
+   private Set<boys> by;
+   
+}

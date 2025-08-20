@@ -1,0 +1,10 @@
+package com.dao;
+
+import org.hibernate.cfg.Configuration;
+
+public class updatedao {
+  public void updatedt() {
+	 Configuration cfg = new Configuration();
+	 
+  }
+}
